@@ -1,5 +1,7 @@
 # FORGE Creative Partner
 
+> FORGE is now maintained under Piedra Roja Group. Visit the [company repository](https://github.com/piedrarojagroup-tech/forge) and the [current walkthrough](https://piedrarojagroup-tech.github.io/forge/site/).
+
 FORGE helps game artists, designers, and small teams turn ideas and existing artwork into a clear plan for what to make next. Start with a sketch, a mechanic, a few references, or assets you already have. Talk through the choices in Codex and keep the decisions, revisions, and deliverables together on one editable canvas.
 
 [Online walkthrough](https://markkuang9-prg.github.io/forge/site/) · [Quickstart](docs/QUICKSTART.md)
