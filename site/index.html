@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FORGE is a creative partner for game artists and designers. Bring an idea or assets, make decisions on a board, and give your team work they can start.">
+  <meta name="theme-color" content="#111916">
+  <title>FORGE — Creative Partner for Game Development</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./guide.js" defer></script>
+</head>
+<body>
+  <header class="mast wrap">
+    <a class="brand" href="./" aria-label="FORGE home">FORGE</a>
+    <nav aria-label="Site"><a href="#workflow">How it works</a><a href="#start">Get started</a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div>
+        <p class="kicker">A creative partner for game development</p>
+        <h1 id="hero-title">Give your idea a way forward.</h1>
+        <p class="intro">Bring a sketch, a mechanic, or a folder of assets. FORGE helps you decide what to make, see what you can reuse, and hand off the next piece of work.</p>
+        <a class="button" href="#workflow">Explore the workflow <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure>
+        <img src="../docs/forge-workflow.webp" width="1536" height="1024" alt="An illustrated game production board with rain-soaked reference photos, a stable and cart, modular props, and team task cards.">
+        <figcaption>Illustrated workflow inspired by the Rainpost project board.</figcaption>
+      </figure>
+    </section>
+    <section class="workflow" id="workflow" aria-labelledby="workflow-title">
+      <div class="wrap">
+        <h2 id="workflow-title">From idea to handoff</h2>
+        <p class="lede">A small game scene gives each step a concrete example. In Rainpost, the player looks into the past to find where a cart went.</p>
+        <div class="steps">
+          <details open>
+            <summary><span class="step-no">01</span><span>Start with what you have</span></summary>
+            <div class="detail"><p>Give FORGE a question, sketch, mechanic, or set of files. Decide what you want a player to see and do. Save the choice on your board.</p><p class="example">Rainpost starts with one question. Which way did the cart go?</p></div>
+          </details>
+          <details>
+            <summary><span class="step-no">02</span><span>Add references and choose a view</span></summary>
+            <div class="detail"><p>Put images beside the decision they support. Say what to borrow from each one. Use your gameplay camera to check what the player can read.</p><p class="example">Use the angled view for navigation and a close-up to read the wheel.</p></div>
+          </details>
+          <details>
+            <summary><span class="step-no">03</span><span>Count the work and find what to reuse</span></summary>
+            <div class="detail"><p>See which drawings, models, and interactions you need. List the existing pieces you can keep and the parts you need to adapt.</p><p class="example">Reuse the cart and stable. Make one copy of the wheel with a missing spoke.</p></div>
+          </details>
+          <details>
+            <summary><span class="step-no">04</span><span>Give each person a clear task</span></summary>
+            <div class="detail"><p>Put the owner, reference, quantity, output, and acceptance check in the task. A concept artist, 3D artist, and level designer each get different instructions.</p><p class="example">Draw the wheel close-up. Build an editable wheel mesh. Wire the click and camera return.</p></div>
+          </details>
+          <details>
+            <summary><span class="step-no">05</span><span>Test, review, and pick up later</span></summary>
+            <div class="detail"><p>Check the shot in Blender or test the route in your game editor. Keep the result with your design notes and files. When a choice changes, keep the earlier version and review the tasks that depend on it.</p><p class="example">If the wheel clue changes, check the close-up, wheel mesh, and click feedback.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="start wrap" id="start" aria-labelledby="start-title">
+      <div>
+        <h2 id="start-title">Try it in Codex</h2>
+        <p>FORGE runs on your computer through Codex. The editable side panel uses the separate Codex-Canvas plugin.</p>
+        <p><a href="https://github.com/markkuang9-PRG/forge">View the quickstart on GitHub</a></p>
+      </div>
+      <div>
+        <ol>
+          <li>Open the FORGE source folder in Codex. Install Node.js 24 and Git if they are missing.</li>
+          <li>Start a conversation. Ask FORGE to help you make a game or organize the material you already have.</li>
+          <li>Confirm a direction, open the board, and pick the next task.</li>
+        </ol>
+        <div class="prompt">
+          <code id="starter-text">Start FORGE Creative Partner</code>
+          <button type="button" id="copy-starter">Copy prompt</button>
+        </div>
+        <p id="copy-status" class="status" role="status"></p>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="./">FORGE</a><span>Creative Partner · Workflow guide</span></footer>
+</body>
+</html>

@@ -1,0 +1,59 @@
+:root {
+  color-scheme: dark;
+  --page: #111916;
+  --surface: #18231e;
+  --text: #f4f0e4;
+  --quiet: #c2c8ba;
+  --line: #3e4d42;
+  --accent: #e8b771;
+  font: 16px/1.55 "Avenir Next", "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--page); color: var(--text); }
+a { color: inherit; }
+a:focus-visible, summary:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.wrap { width: min(71rem, 100% - 3rem); margin-inline: auto; }
+.mast, .footer { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.4rem; }
+.brand { color: var(--text); font-weight: 850; letter-spacing: .16em; text-decoration: none; }
+.brand:hover, nav a:hover { color: var(--accent); }
+nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .55rem 1.5rem; color: var(--quiet); }
+nav a { text-decoration: none; }
+.hero { display: grid; grid-template-columns: .85fr 1.15fr; gap: clamp(1.7rem, 5vw, 4.5rem); align-items: center; padding-block: clamp(2.75rem, 8vw, 7rem); }
+.kicker { color: var(--accent); font-size: .8rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.02; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(3.1rem, 6.1vw, 6rem); letter-spacing: -.055em; }
+h2 { font-size: clamp(2.75rem, 5.2vw, 4.3rem); letter-spacing: -.045em; }
+.intro, .lede { color: var(--quiet); font-size: clamp(1.06rem, 1.3vw, 1.25rem); max-width: 37rem; margin-block: 1.3rem; }
+.button { display: inline-flex; gap: 1rem; align-items: center; text-decoration: none; background: var(--accent); color: #201b14; padding: .75rem 1.1rem; border-radius: .25rem; font-weight: 750; }
+.button:hover { background: #f2d29e; }
+figure { margin: 0; min-width: 0; }
+figure img { width: 100%; height: auto; display: block; border-radius: .6rem; border: 1px solid var(--line); box-shadow: 0 1.1rem 3rem #0006; }
+figcaption { margin-block-start: .6rem; color: var(--quiet); font-size: .84rem; }
+.workflow { background: var(--surface); border-block: 1px solid var(--line); padding-block: clamp(2.75rem, 7vw, 6rem); }
+.steps { margin-top: 2rem; }
+details { border-top: 1px solid var(--line); }
+details:last-child { border-bottom: 1px solid var(--line); }
+summary { display: flex; align-items: baseline; gap: 1rem; padding: 1.15rem .4rem; cursor: pointer; font-weight: 700; font-size: clamp(1.05rem, 2vw, 1.36rem); }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; margin-left: auto; color: var(--accent); }
+details[open] summary::after { content: "−"; }
+.step-no { color: var(--accent); font-variant-numeric: tabular-nums; font-size: .8rem; }
+.detail { padding: 0 1rem 1rem 2.4rem; max-width: 48rem; }
+.detail p { margin: 0 0 .65rem; }
+.example { color: var(--quiet); }
+.start { padding-block: clamp(2.75rem, 7vw, 6rem); display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.25rem, 5vw, 4rem); align-items: start; }
+.start p { color: var(--quiet); max-width: 32rem; }
+.start ol { padding-inline-start: 1.2rem; margin-block-start: .15rem; }
+.start li + li { margin-block-start: .6rem; }
+.prompt { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem .8rem; padding: .7rem .9rem; border: 1px solid var(--line); background: var(--surface); border-radius: .25rem; }
+.prompt code { color: var(--text); overflow-wrap: anywhere; }
+.prompt button { background: transparent; color: var(--accent); font: inherit; border: 1px solid var(--line); border-radius: .25rem; padding: .25rem .6rem; cursor: pointer; }
+.prompt button:hover { border-color: var(--accent); }
+.status { margin: .5rem 0 0; min-height: 1.55rem; }
+.footer { color: var(--quiet); border-top: 1px solid var(--line); font-size: .9rem; }
+@media (max-width: 47rem) {
+  .wrap { width: calc(100% - 2rem); }
+  .hero, .start { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
